@@ -1,0 +1,7 @@
+services:
+  trainer:
+    build:
+      context: .
+      dockerfile: infra/docker/trainer.Dockerfile
+    env_file: [.env.example]
+    volumes: [".:/workspace"]
