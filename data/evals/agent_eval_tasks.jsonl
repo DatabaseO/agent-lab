@@ -1,0 +1,2 @@
+{"task_id": "rag-001", "query": "请说明 MiMo Agent OS 的核心模块，并引用知识库证据", "expected_keywords": ["Agent Runtime", "RAG", "Training"], "require_citations": true}
+{"task_id": "train-001", "query": "请给出 SFT、LoRA、续训和偏好数据的完整方案", "expected_keywords": ["SFT", "LoRA", "续训", "偏好"], "require_citations": true}

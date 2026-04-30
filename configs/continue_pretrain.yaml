@@ -1,0 +1,9 @@
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+corpus_file: data/datasets/continue_pretrain_corpus.txt
+output_dir: outputs/domain-continued-pretrain
+block_size: 2048
+learning_rate: 0.00005
+num_train_epochs: 1
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+use_lora: true

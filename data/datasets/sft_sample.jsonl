@@ -1,0 +1,2 @@
+{"messages": [{"role": "system", "content": "你是企业级 Agent。"}, {"role": "user", "content": "如何设计一个 RAG Agent？"}, {"role": "assistant", "content": "应包含文档摄取、切分、embedding、检索、重排、引用和评测闭环。"}]}
+{"messages": [{"role": "system", "content": "你是企业级 Agent。"}, {"role": "user", "content": "LoRA 微调和续训有什么区别？"}, {"role": "assistant", "content": "LoRA/SFT 面向指令行为适配，续训面向领域知识和语言分布适配。两者可以组合，但要做好评测和防止遗忘。"}]}
